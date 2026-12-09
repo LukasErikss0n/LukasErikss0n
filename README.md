@@ -39,7 +39,7 @@ I'm an engineering student at **Luleå University of Technology (LTU)** who like
         <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
         <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" />
       </p>
-       <p>🔗 <a href="https://github/matchcalender/cyd-firmware-releases">cyd-firmware-releases</a> 
+       <p>🔗 <a href="https://github.com/MatchCalender/cyd-firmware-releases">cyd-firmware-releases</a> 
     </td>
   </tr>
   <tr>
