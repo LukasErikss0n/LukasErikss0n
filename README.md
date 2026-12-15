@@ -55,28 +55,3 @@ I'm an engineering student at **Luleå University of Technology (LTU)** who like
     </td>
   </tr>
 </table>
-
-## Tech stack
-
-<p align="center">
-  <b>Languages</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=py,ts,js,java,cpp,html,css&theme=dark" />
-</p>
-
-<p align="center">
-  <b>Frameworks & tools</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=vue,vite,tailwind,fastapi,postgres,docker,githubactions,cloudflare&theme=dark" />
-</p>
-
-<p align="center">
-  <b>Environment & hardware</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=linux,arch,bash,git,github,arduino,matlab&theme=dark" />
-</p>
-
-## GitHub metrics
-
-<p align="center">
-  <img src="/github-metrics.svg" alt="GitHub metrics" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" width="100%" />
